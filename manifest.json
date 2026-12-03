@@ -1,7 +1,7 @@
 {
   "name": "SECURITY GROUP · Layihələr",
   "short_name": "Layihələr",
-  "description": "AN Psixoloji və SECURITY GROUP proyektləri",
+  "description": "SECURITY GROUP proyektləri",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
