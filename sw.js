@@ -1,4 +1,4 @@
-const CACHE = "menyu-v8";
+const CACHE = "menyu-v9";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
